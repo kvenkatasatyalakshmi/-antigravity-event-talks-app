@@ -6,7 +6,6 @@ A premium, glassmorphic dark-themed web application built using **Python Flask**
 ---
 
 ## Features
-
 - **Live RSS/Atom Parser**: Dynamically pulls feed updates directly from the official Google Cloud Feed (`https://docs.cloud.google.com/feeds/bigquery-release-notes.xml`).
 - **Interactive UI & Filtering**: 
   - **Category Pills**: Toggle quickly between *Features*, *Changes*, *Issues*, and *Deprecations*.
